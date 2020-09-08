@@ -24,7 +24,6 @@ Añadimos una nueva entrada en el PATH con JAVA_HOME y el directorio /bin. Para 
 
 En este caso se añadiría como: C:\Program Files\Java\jdk-14.0.2\bin
 
-
 ## Paso 4: Comprobamos que tenemos Java instalado correctamente viendo la versión
 
 Abrimos el Powershell o terminal CMD y escribimos el siguiente comando:
