@@ -1,5 +1,5 @@
 ## Paso 1: Descargar Apache Maven
-Podemos descargar el zip de la [web oficial de Maven](http://maven.apache.org/download.cgi)
+Podemos descargar el zip (apache-maven-3.6.3-bin.zip) de la [web oficial de Maven](http://maven.apache.org/download.cgi)
 
 Se descomprime en una carpeta "Maven" que se ha creado en C:\
 
