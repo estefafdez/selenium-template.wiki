@@ -1,5 +1,7 @@
 * Nota: este tutorial está pensando para el sistema operativo Windows. 
 
+El JDK (Java Development Kit) es un subconjunto de lo que se define como un kit de desarrollo de software (SDK) en términos generales.
+
 ## Paso 1: Descargar el SDK. 
 
 Podemos descargar el SDK desde la siguiente [URL](https://www.oracle.com/java/technologies/javase-downloads.html)
@@ -25,7 +27,7 @@ En este caso se añadiría como: C:\Program Files\Java\jdk-14.0.2\bin
 
 ## Paso 4: Comprobamos que tenemos Java instalado correctamente viendo la versión. 
 
-Abrimos el Powershell o terminal CMD y escribimos en siguiente comando:
+Abrimos el Powershell o terminal CMD y escribimos el siguiente comando:
 
 `java -version`
 
