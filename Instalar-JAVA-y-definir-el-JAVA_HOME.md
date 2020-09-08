@@ -33,4 +33,6 @@ Abrimos el Powershell o terminal CMD y escribimos el siguiente comando:
 
 Con esto nos aparecerá un mensaje mostrándonos la versión concreta instalada de Java en nuestro equipo y sabremos si las variables se han definido bien:
 
-`poner ejemplo de versión de java`
+`java version "14.0.2" 2020-07-14
+Java(TM) SE Runtime Environment (build 14.0.2+12-46)
+Java HotSpot(TM) 64-Bit Server VM (build 14.0.2+12-46, mixed mode, sharing)`
