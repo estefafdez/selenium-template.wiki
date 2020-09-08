@@ -10,13 +10,18 @@ Instalamos el SDK ejecutando el .exe que nos hemos descargado. Una vez instalado
 
 ## Paso 3: Definir el JAVA_HOME en las variables del sistema. 
 
-Abrimos las variables del sistema (...) y añadimos dos valores:
+Abrimos las variables del sistema ("Editar las variables del sistema" > Opciones avanzadas > "Variables de entorno") y añadimos dos valores:
 
 `JAVA_HOME = "RUTA A LA CARPETA DONDE HEMOS INSTALADO JAVA"`
 
-Añadimos una nueva entrada en el PATH con JAVA_HOME y el directorio /bin:
+En este caso la ruta sería: C:\Program Files\Java\jdk-14.0.2
+
+Añadimos una nueva entrada en el PATH con JAVA_HOME y el directorio /bin. Para ello seleccionamos la variable del sistema "Path", pulsamos en "Editar" y añadimos con "Nuevo":
 
 `PATH = ${JAVA_HOME}/bin`
+
+En este caso se añadiría como: C:\Program Files\Java\jdk-14.0.2\bin
+
 
 ## Paso 4: Comprobamos que tenemos Java instalado correctamente viendo la versión. 
 
