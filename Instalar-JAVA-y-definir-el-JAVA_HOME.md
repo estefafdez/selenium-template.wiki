@@ -2,7 +2,7 @@
 
 El JDK (Java Development Kit) es un subconjunto de lo que se define como un kit de desarrollo de software (SDK) en términos generales.
 
-## Paso 1: Descargar el SDK. 
+## Paso 1: Descargar el SDK
 
 Podemos descargar el SDK desde la siguiente [URL](https://www.oracle.com/java/technologies/javase-downloads.html)
 
