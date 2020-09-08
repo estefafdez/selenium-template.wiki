@@ -22,11 +22,8 @@ Abrimos el Powershell o terminal CMD y escribimos el siguiente comando:
 Y obtenemos:
 
 `Maven home: C:\Maven\apache-maven-3.6.3\bin\..
-
 Java version: 14.0.2, vendor: Oracle Corporation, runtime: C:\Program Files\Java\jdk-14.0.2
-
 Default locale: es_ES, platform encoding: Cp1252
-
 OS name: "windows 10", version: "10.0", arch: "amd64", family: "windows"`
 
 
