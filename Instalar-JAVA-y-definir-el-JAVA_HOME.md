@@ -12,7 +12,7 @@ Instalamos el SDK ejecutando el .exe que nos hemos descargado. Una vez instalado
 
 ## Paso 3: Definir el JAVA_HOME en las variables del sistema 
 
-Abrimos las variables del sistema ("Editar las variables del sistema" > Opciones avanzadas > "Variables de entorno") y se añade una "Variable del sistema":
+Abrimos las variables del sistema ("Editar las variables del sistema" > Opciones avanzadas > "Variables de entorno") y se añade una "Variable del sistema" con el botón "Nueva":
 
 `JAVA_HOME = "RUTA A LA CARPETA DONDE HEMOS INSTALADO JAVA"`
 
