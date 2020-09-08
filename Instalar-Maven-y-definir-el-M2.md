@@ -19,7 +19,7 @@ Abrimos el Powershell o terminal CMD y escribimos el siguiente comando:
 
 `mvn -version`
 
-Y obtenemos el mensaje que indica la versión:
+Y obtenemos el mensaje que indica la versión, por lo que la variable se ha definido correctamente:
 
 `Maven home: C:\Maven\apache-maven-3.6.3\bin\..
 Java version: 14.0.2, vendor: Oracle Corporation, runtime: C:\Program Files\Java\jdk-14.0.2
