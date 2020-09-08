@@ -10,7 +10,7 @@ Podemos descargar el SDK desde la siguiente [URL](https://www.oracle.com/java/te
 
 Instalamos el SDK ejecutando el .exe que nos hemos descargado. Una vez instalado tenemos que ver la ruta donde lo hemos instalado (en este caso en: C:\Program Files\Java), ya que la tendremos que definir después en las variables del sistema. 
 
-## Paso 3: Definir el JAVA_HOME en las variables del sistema. 
+## Paso 3: Definir el JAVA_HOME en las variables del sistema 
 
 Abrimos las variables del sistema ("Editar las variables del sistema" > Opciones avanzadas > "Variables de entorno") y añadimos dos valores:
 
@@ -25,7 +25,7 @@ Añadimos una nueva entrada en el PATH con JAVA_HOME y el directorio /bin. Para 
 En este caso se añadiría como: C:\Program Files\Java\jdk-14.0.2\bin
 
 
-## Paso 4: Comprobamos que tenemos Java instalado correctamente viendo la versión. 
+## Paso 4: Comprobamos que tenemos Java instalado correctamente viendo la versión
 
 Abrimos el Powershell o terminal CMD y escribimos el siguiente comando:
 
