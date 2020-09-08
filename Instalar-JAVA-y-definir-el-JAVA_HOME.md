@@ -14,7 +14,7 @@ Abrimos las variables del sistema ("Editar las variables del sistema" > Opciones
 
 `JAVA_HOME = "RUTA A LA CARPETA DONDE HEMOS INSTALADO JAVA"`
 
-En este caso la ruta sería: C:\Program Files\Java\jdk-14.0.2
+En este caso el nombre de la variable es "JAVA_HOME" y la ruta es "C:\Program Files\Java\jdk-14.0.2"
 
 Añadimos una nueva entrada en el PATH con JAVA_HOME y el directorio /bin. Para ello seleccionamos la variable del sistema "Path", pulsamos en "Editar" y añadimos con "Nuevo":
 
