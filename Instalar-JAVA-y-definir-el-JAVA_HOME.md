@@ -8,7 +8,7 @@ Podemos descargar el SDK desde la siguiente [URL](https://www.oracle.com/java/te
 
 ## Paso 2: Instalar el SDK
 
-Instalamos el SDK ejecutando el .exe que nos hemos descargado. Una vez instalado tenemos que ver la ruta donde lo hemos instalado ya que la tendremos que definir después en las variables del sistema. 
+Instalamos el SDK ejecutando el .exe que nos hemos descargado. Una vez instalado tenemos que ver la ruta donde lo hemos instalado (en este caso en: C:\Program Files\Java), ya que la tendremos que definir después en las variables del sistema. 
 
 ## Paso 3: Definir el JAVA_HOME en las variables del sistema. 
 
