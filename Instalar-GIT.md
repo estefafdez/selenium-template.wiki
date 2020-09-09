@@ -1,1 +1,7 @@
-Instalar GIT
+## Paso 1: Descargar Git
+
+Se puede descargar la última versión de Git para Windows desde la [URL](https://git-scm.com/download/win)
+
+## Paso 2: Instalar Git
+
+Una vez descargado, seguimos los pasos del instalador.
