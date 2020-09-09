@@ -10,6 +10,6 @@ Contenido de esta wiki:
 
 [3. Instalar GIT](https://github.com/estefafdez/selenium-template/wiki/Instalar-GIT)
 
-   [3.1 Comandos básicos de GIT](https://github.com/estefafdez/selenium-template/wiki/Comandos-b%C3%A1sicos-de-GIT)
+> [3.1 Comandos básicos de GIT](https://github.com/estefafdez/selenium-template/wiki/Comandos-b%C3%A1sicos-de-GIT)
 
 [4. Generar clave SSH y añadirla a GitHub](https://github.com/estefafdez/selenium-template/wiki/Generar-clave-SSH-y-a%C3%B1adirla-a-GitHub)
