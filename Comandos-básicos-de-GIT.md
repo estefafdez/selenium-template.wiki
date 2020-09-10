@@ -1,4 +1,4 @@
-Recomendación: curso básico gratuito de Git de Code School llamado [Try Git](https://www.pluralsight.com/courses/how-git-works)
+**Recomendación**: curso básico gratuito de Git de Code School llamado [Try Git](https://www.pluralsight.com/courses/how-git-works)
 
 ## Configurar una cuenta de Git
 
@@ -43,10 +43,10 @@ git add example.txt
 
 Tenemos varias categorías cuando vamos a añadirlo que debemos tener en cuenta:
 
-    - **Staged:** ficheros listos para hacer el commit.
-    - **Unstaged:** ficheros con cambios que no están preparados para hacer el commit.
-    - **Untracked:** Ficheros que no están en Git, normalmente son ficheros nuevos o recién creados.
-    - **Deleted:** Ficheros que han sido borrados del proyecto pero aún no lo han sido de Git.
+- **Staged:** ficheros listos para hacer el commit.
+- **Unstaged:** ficheros con cambios que no están preparados para hacer el commit.
+- **Untracked:** Ficheros que no están en Git, normalmente son ficheros nuevos o recién creados.
+- **Deleted:** Ficheros que han sido borrados del proyecto pero aún no lo han sido de Git.
 
 Podemos añadir todos los cambios con el siguiente comando:
 
