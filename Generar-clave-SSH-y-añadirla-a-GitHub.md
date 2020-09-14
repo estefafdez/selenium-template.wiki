@@ -13,6 +13,12 @@ En el caso de que no esté la carpeta ".ssh" (se creará con "mkdir ~/.ssh") ni 
 
 `$ ssh-keygen`
 
+De esta forma se creará un par de claves pública y privada. Tras confirmar dónde se van a guardar las claves y la contraseña (o passphrase), que se puede dejar en blanco para no tener que introducirla al usar la clave, se generará la clave. 
+
+A continuación se copiará el contenido del archivo terminado en ".pub" que se obtendrá de esta forma:
+
+`cat ~/.ssh/id_rsa.pub`
+
 ## Paso 2: Añadir la clave a GitHub 
 
 En [GitHub](https://github.com) se elige la opción "Settings" del menú de usuario y en los ajustes personales pulsamos en "SSH and GPG keys". 
