@@ -9,6 +9,10 @@ $ cd ~/.ssh
 $ ls
 ```
 
+En el caso de que no esté la carpeta ".ssh" (se creará con "mkdir ~/.ssh") ni los archivos con nombres iguales o similares a "id_rsa" y "id_rsa.pub", se crearán usando el programa **ssh-keygen**:
+
+`$ ssh-keygen`
+
 ## Paso 2: Añadir la clave a GitHub 
 
 En [GitHub](https://github.com) se elige la opción "Settings" del menú de usuario y en los ajustes personales pulsamos en "SSH and GPG keys". 
