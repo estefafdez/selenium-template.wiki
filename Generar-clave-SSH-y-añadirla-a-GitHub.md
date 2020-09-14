@@ -21,4 +21,4 @@ A continuación se copiará el contenido del archivo terminado en ".pub", que se
 
 ## Paso 2: Añadir la clave a GitHub 
 
-En [GitHub](https://github.com) se elige la opción "Settings" del menú de usuario y en los ajustes personales pulsamos en "SSH and GPG keys". En el apartado "SSH keys" se añadirá la clave generada pulsando en el botón "New SSH key", añadiéndole un título y la clave en "Key". Al pulsar en el botón "Add SSH key" se habrá añadido y podremos ver la fecha de creación y la última vez que fue usada.
+En [GitHub](https://github.com) se elige la opción "Settings" del menú de usuario y en los ajustes personales pulsamos en "SSH and GPG keys". En el apartado "SSH keys" se añadirá la clave generada pulsando en el botón "New SSH key", añadiéndole un título y la clave que se ha copiado anteriormente en "Key". Al pulsar en el botón "Add SSH key" se habrá añadido y podremos ver la fecha de creación y la última vez que fue usada.
