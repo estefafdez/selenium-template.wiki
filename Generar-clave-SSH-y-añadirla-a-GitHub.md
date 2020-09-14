@@ -6,7 +6,6 @@ En el caso de no disponer de una clave pública SSH deberá generarse. Las clave
 
 ```
 $ cd ~/.ssh
-
 $ ls
 ```
 
