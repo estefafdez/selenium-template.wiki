@@ -4,8 +4,11 @@ Cómo generar una clave SSH y añadirla a GitHub.
 
 En el caso de no disponer de una clave pública SSH deberá generarse. Las claves SSH se guardan en la carpeta ~/.ssh. Para comprobar si el usuario tiene ya una clave, a través de la consola de PowerShell hay que situarse en la carpeta y ver el contenido:
 
-`$ cd ~/.ssh`
-`$ ls`
+```
+$ cd ~/.ssh
+
+$ ls
+```
 
 ## Paso 2: Añadir la clave a GitHub 
 
