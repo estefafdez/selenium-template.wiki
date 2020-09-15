@@ -15,3 +15,5 @@ Contenido de esta wiki:
 [4. Generar clave SSH y añadirla a GitHub](https://github.com/estefafdez/selenium-template/wiki/Generar-clave-SSH-y-a%C3%B1adirla-a-GitHub)
 
 [5. Instalar Eclipse](https://github.com/estefafdez/selenium-template/wiki/Instalar-Eclipse.)
+
+[6. Instalar Eclipse](https://github.com/estefafdez/selenium-template/wiki/Qu%C3%A9-es-Selenium:-diferencias-entre-Webdriver-e-IDE)
