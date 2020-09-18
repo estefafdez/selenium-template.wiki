@@ -4,6 +4,8 @@ En esta wiki iremos añadiendo toda la info que necesitaremos para este proyecto
 
 Contenido de esta wiki:
 
+## Configuración del Entorno y base técnica. 
+
 [1. Instalar JAVA y definir el JAVA_HOME](https://github.com/estefafdez/selenium-template/wiki/Instalar-JAVA-y-definir-el-JAVA_HOME)
 
 [2. Instalar Maven y definir el M2](https://github.com/estefafdez/selenium-template/wiki/Instalar-Maven-y-definir-el-M2)
@@ -17,5 +19,7 @@ Contenido de esta wiki:
 [5. Instalar Eclipse](https://github.com/estefafdez/selenium-template/wiki/Instalar-Eclipse.)
 
 > [5.1 Importar un proyecto en Eclipse y cambiar la versión de Java](https://github.com/estefafdez/selenium-template/wiki/Importar-un-proyecto-en-Eclipse-y-cambiar-la-versi%C3%B3n-de-Java)
+
+## Selenium 
 
 [6. Qué es Selenium: diferencias entre Webdriver e IDE](https://github.com/estefafdez/selenium-template/wiki/Qu%C3%A9-es-Selenium:-diferencias-entre-Webdriver-e-IDE)
