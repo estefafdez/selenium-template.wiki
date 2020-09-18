@@ -16,4 +16,6 @@ Contenido de esta wiki:
 
 [5. Instalar Eclipse](https://github.com/estefafdez/selenium-template/wiki/Instalar-Eclipse.)
 
+> [5.1 Importar un proyecto en Eclipse y cambiar la versión de Java](https://github.com/estefafdez/selenium-template/wiki/Importar-un-proyecto-en-Eclipse-y-cambiar-la-versi%C3%B3n-de-Java)
+
 [6. Qué es Selenium: diferencias entre Webdriver e IDE](https://github.com/estefafdez/selenium-template/wiki/Qu%C3%A9-es-Selenium:-diferencias-entre-Webdriver-e-IDE)
