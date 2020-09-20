@@ -18,7 +18,7 @@ Para instalar una aplicación mediante MarketPlace tenemos que seleccionar la op
 
 Para TestNG, esta opción no está disponible así que tenemos que instalarlo mediante el segundo método disponible. 
 
-### Instalar un plugin Mediante URL. 
+### Instalar un plugin Mediante URL
 
 Para instalar un plugin mediante URL en Eclipse tenemos que seleccionar la opción "Install New Software..." de la opción **Help** de la barra de menú.
 
