@@ -16,7 +16,7 @@ Contenido de esta wiki:
 
 [4. Generar clave SSH y añadirla a GitHub](https://github.com/estefafdez/selenium-template/wiki/Generar-clave-SSH-y-a%C3%B1adirla-a-GitHub)
 
-[5. Instalar Eclipse](https://github.com/estefafdez/selenium-template/wiki/Instalar-Eclipse.)
+[5. Instalar Eclipse](https://github.com/estefafdez/selenium-template/wiki/Instalar-Eclipse-y-TestNG)
 
 > [5.1 Importar un proyecto en Eclipse y cambiar la versión de Java](https://github.com/estefafdez/selenium-template/wiki/Importar-un-proyecto-en-Eclipse-y-cambiar-la-versi%C3%B3n-de-Java)
 
