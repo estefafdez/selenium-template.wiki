@@ -27,3 +27,7 @@ Contenido de esta wiki:
 ## Selenium 
 
 [8. Qué es Selenium: diferencias entre Webdriver e IDE](https://github.com/estefafdez/selenium-template/wiki/Qu%C3%A9-es-Selenium:-diferencias-entre-Webdriver-e-IDE)
+
+## Información adicional
+
+[Añagir git al PATH para verlo en el Powershell](https://github.com/estefafdez/selenium-template/wiki/A%C3%B1agir-git-al-PATH-para-verlo-en-el-Powershell)
