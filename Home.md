@@ -4,7 +4,7 @@ En esta wiki iremos añadiendo toda la info que necesitaremos para este proyecto
 
 Contenido de esta wiki:
 
-## Configuración del Entorno y base técnica. 
+## Configuración del Entorno y base técnica 
 
 [1. Instalar JAVA y definir el JAVA_HOME](https://github.com/estefafdez/selenium-template/wiki/Instalar-JAVA-y-definir-el-JAVA_HOME)
 
@@ -20,6 +20,10 @@ Contenido de esta wiki:
 
 > [5.1 Importar un proyecto en Eclipse y cambiar la versión de Java](https://github.com/estefafdez/selenium-template/wiki/Importar-un-proyecto-en-Eclipse-y-cambiar-la-versi%C3%B3n-de-Java)
 
+[6. Crear un fork del proyecto en Github](https://github.com/estefafdez/selenium-template/wiki/Crear-un-fork-del-proyecto-en-Github)
+
+[7. Descargar el nuevo proyecto y enlazar un repo local y remoto](https://github.com/estefafdez/selenium-template/wiki/Descargar-el-nuevo-proyecto-y-enlazar-un-repo-local-y-remoto)
+
 ## Selenium 
 
-[6. Qué es Selenium: diferencias entre Webdriver e IDE](https://github.com/estefafdez/selenium-template/wiki/Qu%C3%A9-es-Selenium:-diferencias-entre-Webdriver-e-IDE)
+[8. Qué es Selenium: diferencias entre Webdriver e IDE](https://github.com/estefafdez/selenium-template/wiki/Qu%C3%A9-es-Selenium:-diferencias-entre-Webdriver-e-IDE)
