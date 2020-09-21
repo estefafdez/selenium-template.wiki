@@ -1,4 +1,4 @@
-Una vez que tenemos una copia (fork) del proyecto en nuestro repositorio, hacemos un clonado para guardarlo en nuestro ordenador en local.
+Una vez que tenemos una copia (fork) del proyecto en nuestro repositorio, hacemos un clonado para guardarlo en nuestro ordenador en local. Para obtener la dirección, en Github nos dirigimos al nuestro repositorio, pulsamos en el botón "Code", seleccionamos "SSH" y copiamos la dirección. En PowerShell ejecutamos:
 
 `git clone git@github.com:isabelaliaga/selenium-template.git`
 
