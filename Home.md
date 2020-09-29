@@ -24,9 +24,11 @@ Contenido de esta wiki:
 
 [7. Descargar el nuevo proyecto y enlazar un repo local y remoto](https://github.com/estefafdez/selenium-template/wiki/Descargar-el-nuevo-proyecto-y-enlazar-un-repo-local-y-remoto)
 
+[8. Hacer un Pull Request de un repositorio origen a uno remoto.](https://github.com/estefafdez/selenium-template/wiki/Hacer-un-Pull-Request-de-un-repositorio-origen-a-uno-remoto.)
+
 ## Selenium 
 
-[8. Qué es Selenium: diferencias entre Webdriver e IDE](https://github.com/estefafdez/selenium-template/wiki/Qu%C3%A9-es-Selenium:-diferencias-entre-Webdriver-e-IDE)
+[9. Qué es Selenium: diferencias entre Webdriver e IDE](https://github.com/estefafdez/selenium-template/wiki/Qu%C3%A9-es-Selenium:-diferencias-entre-Webdriver-e-IDE)
 > - [iFrames en Selenium](https://github.com/estefafdez/selenium-template/wiki/iFrames-en-Selenium)
 
 ## Información adicional
