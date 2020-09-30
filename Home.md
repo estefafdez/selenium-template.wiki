@@ -30,7 +30,7 @@ Contenido de esta wiki:
 
 [9. Qué es Selenium: diferencias entre Webdriver e IDE](https://github.com/estefafdez/selenium-template/wiki/Qu%C3%A9-es-Selenium:-diferencias-entre-Webdriver-e-IDE)
 > - [iFrames en Selenium](https://github.com/estefafdez/selenium-template/wiki/iFrames-en-Selenium)
-> - [Selenium Webdriver: seleccionando Xpath.](https://github.com/estefafdez/selenium-template/wiki/Selenium-Webdriver:-seleccionando-Xpath.)
+> - [Seleccionando Xpath.](https://github.com/estefafdez/selenium-template/wiki/Selenium-Webdriver:-seleccionando-Xpath.)
 
 ## Información adicional
 
