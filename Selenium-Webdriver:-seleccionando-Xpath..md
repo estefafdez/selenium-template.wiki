@@ -1,0 +1,1 @@
+El complemento que usaremos para seleccionar y evaluar xPath es: https://chrome.google.com/webstore/detail/chropath/ljngjbnaijcbncmcnjfhigebomdlkcjo
