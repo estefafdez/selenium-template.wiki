@@ -7,6 +7,7 @@ Dependiendo del navegador que usemos, podemos crear instancias de ChromeDriver, 
 ## Navegar a una página
 
 Usamos el driver para navegar a una página concreta:
+
 `driver.navigate().to("http://www.web.com");`
 
 
